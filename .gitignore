@@ -1,0 +1,34 @@
+# Runtime artifacts
+runs/
+runs_release/
+runs_framework/
+runs_framework_*/
+cache/
+cache_framework/
+cache_framework_*/
+.pytest_cache/
+__pycache__/
+*.py[cod]
+
+# Local environments
+.venv/
+venv/
+.env
+.env.*
+
+# Local credentials and provider keys
+local_api_keys.json
+api_keys.json
+*api_key*.json
+*secret*.json
+
+# Internal/private experiment inputs
+/data/*_policy_inventory.json
+/data/*_bot_specific/
+release-denylist.local.txt
+
+# OS/editor noise
+.DS_Store
+.idea/
+.vscode/
+.claude/settings.local.json
